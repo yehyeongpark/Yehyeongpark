@@ -1,19 +1,20 @@
 # Hi there, I'm Yehyeong Park! 👋
 
 ## 🎓 About Me
-- 📚 Student passionate about **Data Science**, analytical problem solving, and interdisciplinary studies.
-- 💡 Exploring foundational tools in data analysis, discrete math, and scientific modeling.
+- 🧬 Sophomore majoring in **Biological Data Science** at Oregon State University, bridging biology, statistics, and computational analysis.
+- 💡 Exploring foundational programming in Python, command-line tools, and quantitative methods for biological research.
+- 🔬 Experienced in wet-lab fundamentals (microscopy, DNA extraction, aseptic technique) alongside data organization and scientific communication.
 
 ## 🎯 Interests & Focus Areas
-- **Data Science & Analytics**: Turning complex datasets into actionable insights.
-- **Problem Solving**: Logic, algorithms, and computational methods.
-- **Continuous Learning**: Building hands-on projects and collaborating with others.
+- **Biological Data Science**: Applying computational and statistical methods to analyze biological and experimental datasets.
+- **Problem Solving & Logic**: Building analytical skills through mathematics, computer science, and algorithmic thinking.
+- **Continuous Learning**: Developing hands-on technical workflows and preparing for interdisciplinary undergraduate research.
 
-## 📬 Connect with Me
+## 📫 Connect with Me
 - GitHub: [@yehyeongpark](https://github.com/yehyeongpark)
 
-### 🛠️ Skills in Progress
-- **Programming & Scripting**: Deepening practical Python skills (pandas, NumPy) for data wrangling and statistical computing.
-- **Database Management**: Practicing intermediate to advanced SQL querying, joins, and schema navigation for relational datasets.
-- **Data Science Foundations**: Expanding knowledge in exploratory data analysis (EDA), statistical modeling, and experimental workflows.
-- **Academic & Research Goals**: Preparing for hands-on undergraduate research through OSU's URSA Engage program and upcoming coursework in computer science and statistics.
+### 🛠 Skills in Progress
+- **Programming & Command Line**: Building practical **Python** fundamentals alongside **UNIX/Linux command-line** workflows.
+- **Quantitative & Computational Foundations**: Strengthening core skills in calculus, discrete math, statistics, and computer science coursework at OSU.
+- **Wet-Lab & Scientific Workflows**: Lab techniques (pipetting, centrifugation, DNA extraction), experimental documentation, and spreadsheet data management.
+- **Academic & Research Goals**: Preparing for hands-on undergraduate research opportunities in computational biology and biological data science.
